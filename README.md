@@ -19,8 +19,8 @@
 ## 👨‍💻 Sobre mim
 
 Me chamo Guilherme Santos, tenho 20 anos e meu primeiro contato com programação foi com 16 anos programando em C fazendo um LED piscar com um Arduino. 
-Venho trabalhando com Java, REST API e venho cada vez mais me interessando por infraestrutura e IA engineering. Busco pela minha primeira oportunidade
-e SONIC_LAB foi o projeto mais notório e que mais aprendi durante esse tempo
+Venho trabalhando com Java, REST API e venho cada vez mais me interessando por infraestrutura e IA engineering. Busco pela minha primeira oportunidade na 
+área de tecnologia e adoro contribuir e aprender em projetos de software.
 
 ---
 
